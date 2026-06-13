@@ -1,0 +1,42 @@
+# Arduino build output
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+
+# Arduino IDE temporary and backup files
+*.ino.*
+*.pde.*
+*.bak
+*.tmp
+*.temp
+*.log
+
+# VS Code and common editor files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+secrets.h
+credentials.h
